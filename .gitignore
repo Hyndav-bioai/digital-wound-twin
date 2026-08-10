@@ -1,0 +1,50 @@
+# --- Byte-compiled / cache --------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Virtual environments ----------------------------------------------------
+.venv/
+venv/
+env/
+
+# --- Environment / secrets ---------------------------------------------------
+.env
+.streamlit/secrets.toml
+
+# --- Data — never commit real or uploaded data -------------------------------
+data/raw/*
+data/processed/*
+data/sample/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/sample/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Models — never commit large checkpoints ---------------------------------
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+
+# --- Uploaded / user images (never persisted to the repo) --------------------
+uploads/
+
+# --- Jupyter -------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Reports generated at runtime --------------------------------------------
+reports/*.pdf
+
+# --- OS / editor cruft --------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+
+# --- Packaging -----------------------------------------------------------
+*.egg-info/
+build/
+dist/

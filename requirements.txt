@@ -1,0 +1,35 @@
+# ---------------------------------------------------------------------------
+# Digital Wound Twin — Python dependencies
+#
+# Grouped by the phase that introduces them (see PROJECT_PHASES in
+# config/settings.py). Installing everything up front is fine — but
+# only the "Phase 1" packages are actually exercised by the app today,
+# and the dashboard's health check reports each one's install status
+# honestly rather than assuming.
+# ---------------------------------------------------------------------------
+
+# --- Phase 1 — core app & dashboard ----------------------------------------
+streamlit>=1.38
+pandas>=2.2
+numpy>=1.26
+pillow>=10.4
+plotly>=5.24
+SQLAlchemy>=2.0
+python-dotenv>=1.0
+
+# --- Phase 3 / 4 — computer vision & segmentation ---------------------------
+opencv-python-headless>=4.10
+torch>=2.3
+torchvision>=0.18
+
+# --- Phase 8 — healing prediction model -------------------------------------
+scikit-learn>=1.5
+xgboost>=2.1
+
+# --- Phase 11 — research report generation ----------------------------------
+reportlab>=4.2
+
+# --- Dev / quality tooling ---------------------------------------------------
+pytest>=8.3
+black>=24.8
+ruff>=0.6
